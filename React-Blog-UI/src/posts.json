@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "title": "Introduction to React",
+        "description": "Learn the basics of React components and JSX.",
+        "category": "Technology"
+    },
+    {
+        "id": 2,
+        "title": "Importance of Problem Solving",
+        "description": "Why problem-solving skills matter in programming.",
+        "category": "Programming"
+    },
+    {
+        "id": 3,
+        "title": "Getting Started with JavaScript",
+        "description": "Explore JavaScript fundamentals and ES6 features.",
+        "category": "Programming"
+    },
+    {
+        "id": 4,
+        "title": "Artificial Intelligence",
+        "description": "An introduction to AI and its applications.",
+        "category": "Technology"
+    }
+]
